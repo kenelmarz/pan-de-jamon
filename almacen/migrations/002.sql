@@ -1,0 +1,3 @@
+CREATE TABLE IF NOT EXISTS observations(id TEXT PRIMARY KEY,production_id TEXT NOT NULL REFERENCES productions(id),batch_id TEXT REFERENCES batches(id),ingredient_id TEXT REFERENCES ingredients(id),field TEXT NOT NULL,value_json TEXT NOT NULL,certainty TEXT NOT NULL,source TEXT NOT NULL,at TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS sales(id TEXT PRIMARY KEY,batch_id TEXT NOT NULL REFERENCES batches(id),qty INTEGER NOT NULL CHECK(qty>0),unit_price_cents INTEGER,date TEXT NOT NULL,notes TEXT,state TEXT NOT NULL DEFAULT 'confirmed');
+CREATE TABLE IF NOT EXISTS package_uses(id TEXT PRIMARY KEY,production_id TEXT NOT NULL REFERENCES productions(id),line_id TEXT NOT NULL REFERENCES purchase_lines(id),packages INTEGER NOT NULL,cost_cents INTEGER NOT NULL,notes TEXT);
