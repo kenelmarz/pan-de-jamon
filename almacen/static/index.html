@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#123e35"><title>Pan de jamón · Almacén y producción</title><link rel="stylesheet" href="/styles.css"><script src="/app.js" defer></script></head>
+<body>
+<header class="top"><a href="#resumen" class="brand"><span class="brand-icon" aria-hidden="true">PJ</span><span>Pan de jamón<small>ALMACÉN Y PRODUCCIÓN</small></span></a><div class="save-state" id="connection" role="status">Conectando con el registro local…</div></header>
+<div class="layout"><aside><nav aria-label="Secciones"><a href="#resumen" data-route="resumen">Resumen</a><a href="#almacen" data-route="almacen">Almacén <span id="stock-badge"></span></a><a href="#produccion" data-route="produccion">Producción</a><a href="#compras" data-route="compras">Compras</a><a href="#planificacion" data-route="planificacion">Próxima compra</a><a href="#historial" data-route="historial">Movimientos</a><a href="#recetas" data-route="recetas">Recetas y evidencia</a><a href="#copias" data-route="copias">Copias y acceso</a></nav><div class="aside-foot">Tus datos se guardan en este ordenador.<br><strong>SQLite · Registro auditable</strong></div></aside><main id="main" tabindex="-1"><p>Cargando el almacén…</p></main></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="modal"><form method="dialog" class="dialog-close"><button aria-label="Cerrar ventana" class="icon-button">×</button></form><div id="modal-content"></div></dialog>
+<template id="offline"><section class="empty"><h1>No puedo conectar con el almacén</h1><p>Comprueba que «Abrir almacén.command» sigue abierto. Los registros guardados permanecen en la base de datos.</p><button id="retry">Volver a conectar</button></section></template>
+</body></html>
